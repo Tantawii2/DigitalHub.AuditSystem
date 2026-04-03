@@ -13,8 +13,5 @@ namespace DigitalHub.AuditSystem.Domain.Entities
 
         public ICollection<Enrollment> Enrollments { get; set; } = new List<Enrollment>();
 
-
-
-
     }
 }
