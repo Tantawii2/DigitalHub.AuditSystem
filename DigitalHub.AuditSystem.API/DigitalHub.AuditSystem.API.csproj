@@ -10,4 +10,13 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\DigitalHub.AuditSystem.Application\DigitalHub.AuditSystem.Application.csproj" />
+    <ProjectReference Include="..\DigitalHub.AuditSystem.Infrastructure\DigitalHub.AuditSystem.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+  </ItemGroup>
+
 </Project>

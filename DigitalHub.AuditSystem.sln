@@ -5,6 +5,12 @@ VisualStudioVersion = 17.14.36930.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitalHub.AuditSystem.API", "DigitalHub.AuditSystem.API\DigitalHub.AuditSystem.API.csproj", "{B1A65086-743A-4DD4-8097-43D12B587A49}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitalHub.AuditSystem.Domain", "DigitalHub.AuditSystem.Domain\DigitalHub.AuditSystem.Domain.csproj", "{50735614-DCBE-4121-90C9-8628D7C2A983}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitalHub.AuditSystem.Application", "DigitalHub.AuditSystem.Application\DigitalHub.AuditSystem.Application.csproj", "{10BC00D5-8629-43A4-A5A9-D3D491E0C323}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitalHub.AuditSystem.Infrastructure", "DigitalHub.AuditSystem.Infrastructure\DigitalHub.AuditSystem.Infrastructure.csproj", "{F9706C74-A6F4-4F89-9306-FD428486B2DD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +21,18 @@ Global
 		{B1A65086-743A-4DD4-8097-43D12B587A49}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B1A65086-743A-4DD4-8097-43D12B587A49}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B1A65086-743A-4DD4-8097-43D12B587A49}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50735614-DCBE-4121-90C9-8628D7C2A983}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50735614-DCBE-4121-90C9-8628D7C2A983}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50735614-DCBE-4121-90C9-8628D7C2A983}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50735614-DCBE-4121-90C9-8628D7C2A983}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10BC00D5-8629-43A4-A5A9-D3D491E0C323}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10BC00D5-8629-43A4-A5A9-D3D491E0C323}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10BC00D5-8629-43A4-A5A9-D3D491E0C323}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10BC00D5-8629-43A4-A5A9-D3D491E0C323}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9706C74-A6F4-4F89-9306-FD428486B2DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9706C74-A6F4-4F89-9306-FD428486B2DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9706C74-A6F4-4F89-9306-FD428486B2DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9706C74-A6F4-4F89-9306-FD428486B2DD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
