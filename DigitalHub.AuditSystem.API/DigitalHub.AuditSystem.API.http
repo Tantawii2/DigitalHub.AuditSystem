@@ -1,0 +1,6 @@
+@DigitalHub.AuditSystem.API_HostAddress = http://localhost:5032
+
+GET {{DigitalHub.AuditSystem.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
