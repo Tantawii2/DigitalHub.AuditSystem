@@ -15,7 +15,10 @@ public static class DbInitializer
             var users = new List<User>
             {
                 new() { Id = 1, Name = "Omar Tantawy" },
-                new() { Id = 2, Name = "Ali Zein" }
+                new() { Id = 2, Name = "Ali Zein" },
+                new() { Id = 3, Name = "Khaled Kassab" },
+                new() { Id = 4, Name = "Mahmoud Elnabwy" },
+                new() { Id = 5, Name = "endimohamed" }
             };
             await context.Users.AddRangeAsync(users);
         }
@@ -25,7 +28,9 @@ public static class DbInitializer
             var courses = new List<Course>
             {
               new() { Id = 1, Title = "ASP.NET Core Fundamentals" },
-              new() { Id = 2, Title = "Clean Architecture Basics" }
+              new() { Id = 2, Title = "Clean Architecture Basics" },
+              new() { Id = 3, Title = "CQRS" },
+              new() { Id = 4, Title = "Event Driven Architecture" }
             };
             await context.Courses.AddRangeAsync(courses);
         }
