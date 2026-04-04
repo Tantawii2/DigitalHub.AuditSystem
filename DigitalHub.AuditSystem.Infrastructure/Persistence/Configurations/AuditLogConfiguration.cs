@@ -16,6 +16,7 @@ namespace DigitalHub.AuditSystem.Infrastructure.Data.Configurations
             builder.ToTable("AuditLogs");
 
             builder.HasKey(x => x.Id);
+            builder.Property(x => x.Id).ValueGeneratedOnAdd();
 
             builder.Property(x => x.Action)
                 .IsRequired()
@@ -32,8 +33,6 @@ namespace DigitalHub.AuditSystem.Infrastructure.Data.Configurations
             builder.Property(x => x.CreatedAt)
                     .IsRequired();
 
-            builder.Property(x => x.Metadata)
-                    .HasColumnType("TEXT");
         }
     }
 }

@@ -16,6 +16,7 @@ namespace DigitalHub.AuditSystem.Infrastructure.Data.Configurations
             builder.ToTable("Courses");
 
             builder.HasKey(x => x.Id);
+            builder.Property(x => x.Id).ValueGeneratedOnAdd();
 
             builder.Property(x => x.Title)
                 .IsRequired()

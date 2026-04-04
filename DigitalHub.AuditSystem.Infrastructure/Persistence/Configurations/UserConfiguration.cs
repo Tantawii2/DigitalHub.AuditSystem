@@ -16,7 +16,7 @@ namespace DigitalHub.AuditSystem.Infrastructure.Data.Configurations
             builder.ToTable("Users");
 
             builder.HasKey(x => x.Id);
-
+            builder.Property(x => x.Id).ValueGeneratedOnAdd();
             builder.Property(x => x.Name)
                 .IsRequired()
                 .HasMaxLength(100);
